@@ -19,7 +19,7 @@ dependencies = [
   "redis>=5",
   "langgraph>=0.2",
   "python-dotenv>=1.0",
-  "clerk-backend-api>=6.0,<7",
+  "clerk-backend-api>=7.3,<8",
   "cryptography>=50,<51",
 ]
 
